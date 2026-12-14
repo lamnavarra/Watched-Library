@@ -50,6 +50,7 @@ genre_colors = {
     "Mystery": "#485A75",
     "Romance": "#C45C82",
     "Sci-Fi": "#367C8D",
+    "Sports": "#FF6B00",
     "Thriller": "#59606F",
     "Other": "#66666F"
 }
