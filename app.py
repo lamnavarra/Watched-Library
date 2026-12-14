@@ -810,6 +810,7 @@ with st.sidebar:
                 "Mystery",
                 "Romance",
                 "Sci-Fi",
+                "Sports",
                 "Thriller",
                 "Other"
             ]
@@ -1308,7 +1309,7 @@ else:
                             genres = [
                                 "Action", "Adventure", "Comedy", "Drama",
                                 "Fantasy", "Horror", "Mystery", "Romance",
-                                "Sci-Fi", "Thriller", "Other"
+                                "Sci-Fi", "Sports", "Thriller", "Other"
                             ]
 
                             current_category = row["category"]
